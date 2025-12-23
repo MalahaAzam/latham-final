@@ -1,0 +1,13 @@
+- [x] Update login.tsx to include full-screen video background using background.mp4
+- [x] Add translucent login form centered on the page
+- [x] Include title.png with width matching the form
+- [x] Style login button with cyan color
+- [x] Ensure proper layout and responsiveness
+- [x] Create userdb/page.tsx with dashboard framework and "You are logged in" heading
+- [x] Update login.tsx to route to /userdb on successful login
+- [ ] Implement Zod schema for email/password validation
+- [ ] Replace basic inputs with UI Input component for accessibility
+- [ ] Add comprehensive error handling for form submission and validation
+- [ ] Enhance responsive design with mobile-first approach
+- [ ] Improve accessibility with ARIA labels and screen reader support
+- [ ] Implement security measures: input sanitization and secure handling
